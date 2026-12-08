@@ -13,7 +13,6 @@ class CoffeeApp extends StatelessWidget {
       title: 'Кав\'ярня «Зерно»',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        // основний колір макета (табл. 1.1)
         colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF6D4C41)),
       ),
       home: const MenuScreen(),
